@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>العربية بين يديك — Exam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f6b5f'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle' fill='%23f3d58a' font-family='serif'%3Eع%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="topbar">
+    <button class="brand" data-nav="home" aria-label="Home">
+      <svg class="star" viewBox="0 0 40 40" aria-hidden="true"><rect x="9" y="9" width="22" height="22" rx="1.5"/><rect x="9" y="9" width="22" height="22" rx="1.5" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="5.5" class="star-core"/></svg>
+      <span class="brand-ar" lang="ar" dir="rtl">الْعَرَبِيَّةُ بَيْنَ يَدَيْكَ</span>
+      <span class="brand-en">Exam</span>
+    </button>
+    <nav>
+      <button data-nav="home">Home</button>
+      <button data-nav="history">Results</button>
+      <button data-nav="settings">Settings</button>
+    </nav>
+  </header>
+
+  <main id="app" aria-live="polite"></main>
+
+  <!-- Data: vocabulary and questions (edit these to add your own) -->
+  <script src="js/arabic.js"></script>
+  <script src="data/units.js"></script>
+  <script src="data/book2.js"></script>
+  <script src="data/notes.js"></script>
+  <script src="data/grammar.js"></script>
+  <script src="data/grammar2.js"></script>
+  <script src="data/reading.js"></script>
+  <script src="data/sentences.js"></script>
+  <script src="data/sounds.js"></script>
+  <!-- App -->
+  <script src="js/bank.js"></script>
+  <script src="js/speech.js"></script>
+  <script src="js/keyboard.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "bayna-yadayk-exam",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Exam and practice app for Al-Arabiyyah Bayna Yadayk Books 1 and 2, plus class notes",
+  "scripts": {
+    "validate": "node tests/validate.js"
+  }
+}
